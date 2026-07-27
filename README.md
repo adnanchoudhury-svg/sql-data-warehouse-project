@@ -9,10 +9,10 @@ The project aims to follow the complete data warehouse lifecycle, including data
 
 The primary goals of this project are to:
 
--Design a scalable SQL Data Warehouse architecture.
--Consolidate raw sales data from multiple source systems.
--Clean and standardise data using ETL processes.
--Implement a dimensional data model using Fact and Dimension tables.
--Create analytical views for reporting and business intelligence.
--Develop SQL queries that answer real-world business questions.
--Demonstrate best practices in SQL development, database design, and data modelling.
+- Design a scalable SQL Data Warehouse architecture.
+- Consolidate raw sales data from multiple source systems.
+- Clean and standardise data using ETL processes.
+- Implement a dimensional data model using Fact and Dimension tables.
+- Create analytical views for reporting and business intelligence.
+- Develop SQL queries that answer real-world business questions.
+- Demonstrate best practices in SQL development, database design, and data modelling.
