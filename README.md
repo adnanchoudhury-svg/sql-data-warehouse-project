@@ -37,7 +37,7 @@ This project addresses these challenges by building a centralised SQL Data Wreho
 ## Skills Demonstrated
 
 - SQL
-- ETL
+- ETL processes
 - Data Warehousing
 - Data Modelling
 - Data Cleaning
