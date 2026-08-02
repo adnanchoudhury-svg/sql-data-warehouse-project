@@ -21,7 +21,7 @@ The primary goals of this project are to:
 
 Organisations often collect data from multiple opertaional systems, consisting of inconsistent data structures, data types, missing data, duplicates and disconenected reporting process, making it difficult to gain insights on sales performance. 
 
-This project addresses these challenges by building a centralised SQL Data Wrehouse that transforms raw transactional data into trusted analytical datasets. This results in a warehouse enabling stakeholders to monitor sales performance, evaluate customer behaviour, identify trends and support strategic decision-making through accurate reporting. 
+This project addresses these challenges by building a centralised SQL Data Warehouse that transforms raw transactional data into trusted analytical datasets. This results in a warehouse enabling stakeholders to monitor sales performance, evaluate customer behaviour, identify trends and support strategic decision-making through accurate reporting. 
 
 ## Key Features 
 
@@ -49,7 +49,7 @@ This project addresses these challenges by building a centralised SQL Data Wreho
 
 ## Learning Outcomes
 
-BY completing this project, I have gained hands-on experience designing a production-style Data Warehouse capable of supporting business reporting and analytics. The project focuses on applying data engineering principles to create reliable, scalable data solutions that enable meaningful business insights and informed decision-making. 
+By completing this project, I have gained hands-on experience designing a production-style Data Warehouse capable of supporting business reporting and analytics. The project focuses on applying data engineering principles to create reliable, scalable data solutions that enable meaningful business insights and informed decision-making. 
 
 
 
