@@ -1,7 +1,9 @@
 /*
 ###################################################
-
+DDL Script: Create Silver Tables 
 ###################################################
+This script creates tables in 'silver' schema.
+We introduce DATETIME2 to track and monitor ETL processes 
 */
 
 USE DataWarehouse;
