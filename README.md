@@ -36,11 +36,20 @@ This project addresses these challenges by building a centralised SQL Data Wreho
 
 ## Skills Demonstrated
 
+- SQL
+- ETL
+- Data Warehousing
+- Data Modelling
+- Data Cleaning
+- Data Engineering
+- Data Quality Management
+- Database Design and Architecture
+- Business Intelligence 
 
 
 ## Learning Outcomes
 
-BY completing this project, I have gained hands-on experience designing a prodcution-style Data Warehouse capable of supporting business reporting and analytics. The project focuses on applying data engineering principles to create reliable, scalable data solutions that enable meaningful business insights and informed decision-making. 
+BY completing this project, I have gained hands-on experience designing a production-style Data Warehouse capable of supporting business reporting and analytics. The project focuses on applying data engineering principles to create reliable, scalable data solutions that enable meaningful business insights and informed decision-making. 
 
 
 
